@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Space-Themed Vocabulary Presentation</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/theme/black.css">
+    <style>
+        /* Custom CSS for space theme will be added here */
+        body {
+            background: radial-gradient(ellipse at center, #0d0d0d 0%, #000000 100%);
+            color: #ffffff;
+        }
+        .reveal .slides {
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="1" fill="%23ffffff" opacity="0.8"/><circle cx="20" cy="30" r="0.5" fill="%23ffffff" opacity="0.6"/><circle cx="80" cy="70" r="0.5" fill="%23ffffff" opacity="0.7"/><circle cx="10" cy="80" r="0.3" fill="%23ffffff" opacity="0.5"/><circle cx="90" cy="20" r="0.4" fill="%23ffffff" opacity="0.6"/></svg>') repeat;
+            background-size: 100px 100px;
+        }
+        .neon-blue { color: #00ffff; text-shadow: 0 0 10px #00ffff; }
+        .neon-purple { color: #ff00ff; text-shadow: 0 0 10px #ff00ff; }
+        .neon-green { color: #00ff00; text-shadow: 0 0 10px #00ff00; }
+        .orb { border-radius: 50%; background: radial-gradient(circle, #00ffff 0%, #0000ff 100%); width: 100px; height: 100px; margin: 0 auto; transition: transform 1s; }
+        .orb.expand { transform: scale(2); }
+        .orbit { animation: orbit 5s linear infinite; }
+        @keyframes orbit { from { transform: rotate(0deg) translateX(100px) rotate(0deg); } to { transform: rotate(360deg) translateX(100px) rotate(-360deg); } }
+        .hidden { display: none; }
+        .reveal { transition: all 0.5s; }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Slide 1: Welcome -->
+            <section>
+                <h1 class="neon-blue">Welcome to Our English Session</h1>
+                <p class="neon-purple">Embark on a Journey Through Vocabulary!</p>
+                <p>Get ready to explore words in the cosmos of language.</p>
+            </section>
+            <!-- Slide 2: Riddle -->
+            <section>
+                <h1 class="neon-green">Solve the Riddle to Unlock the Vocab!</h1>
+                <p>I can make things change without lifting a finger, speed up reactions or spark a war. I'm not alive, but I cause action—what am I?</p>
+                <p>Hint: Think of chemistry or history!</p>
+                <button onclick="revealAnswer()">Reveal Answer</button>
+                <p id="answer" class="hidden neon-blue">Answer: Catalyst</p>
+            </section>
+            <!-- Slide 3: Arbitrary -->
+            <section>
+                <h1 class="neon-blue">Arbitrary (Adj.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> Unreasonable; based on one’s wishes or whims without regard for reason or fairness.</p>
+                    <p><strong>Synonyms:</strong> Capricious, high-handed, autocratic.</p>
+                    <p><strong>Antonyms:</strong> Reasoned, rational, objective, equitable.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>A judge may be criticized for rulings that appear to be arbitrary and without legal precedent.</li>
+                        <li>I don’t know why I chose that one; it was a completely arbitrary decision.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 4: Catalyst -->
+            <section>
+                <h1 class="neon-purple">Catalyst (N.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> A substance that causes or hastens a chemical reaction; any agent that causes change.</p>
+                    <p><strong>Synonyms:</strong> Stimulus, spur, instigator.</p>
+                    <p><strong>Antonyms:</strong> Inhibitor.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>Enzymes are catalysts that aid in the digestion of food.</li>
+                        <li>The bombing attack was the catalyst for war.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 5: Facilitate -->
+            <section>
+                <h1 class="neon-green">Facilitate (V.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> To make easier, to assist.</p>
+                    <p><strong>Synonyms:</strong> Ease, smooth the way, simplify.</p>
+                    <p><strong>Antonyms:</strong> Hamper, hinder, obstruct, impede.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>The Federal Reserve Board may lower interest rates in order to facilitate economic growth.</li>
+                        <li>Her rise to power was facilitated by her influential friends.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 6: Incorrigible -->
+            <section>
+                <h1 class="neon-blue">Incorrigible (Adj.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> Not able to be corrected; beyond control.</p>
+                    <p><strong>Synonyms:</strong> Unruly, intractable, incurable, inveterate.</p>
+                    <p><strong>Antonyms:</strong> Tractable, docile, curable, reparable.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>Criminals deemed incorrigible can expect to receive maximum sentences for their offenses against society.</li>
+                        <li>He is always the class clown, and his teachers say he is incorrigible.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 7: Militant -->
+            <section>
+                <h1 class="neon-purple">Militant (Adj.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> Given to fighting; active and aggressive in support of a cause; (n.) an activist.</p>
+                    <p><strong>Synonyms:</strong> Truculent.</p>
+                    <p><strong>Antonyms:</strong> Unassertive, peaceable, passive.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>In the struggle for civil rights, Martin Luther King, Jr., advocated peaceful rather than militant protest.</li>
+                        <li>Elizabeth Cady Stanton was a militant in the fight for woman suffrage.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 8: Paramount -->
+            <section>
+                <h1 class="neon-green">Paramount (Adj.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> Chief in importance, above all others.</p>
+                    <p><strong>Synonyms:</strong> Supreme, primary, dominant.</p>
+                    <p><strong>Antonyms:</strong> Secondary, subordinate, ancillary.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>The safety of the passengers is paramount to the airline industry.</li>
+                        <li>The patient’s well-being was the doctor’s paramount concern during the surgery.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 9: Rebut -->
+            <section>
+                <h1 class="neon-blue">Rebut (V.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> To offer arguments or evidence that contradict an assertion; to refute.</p>
+                    <p><strong>Synonyms:</strong> Disprove, confute, shoot holes in.</p>
+                    <p><strong>Antonyms:</strong> Confirm, corroborate, substantiate.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>He was able to rebut the accusations made against him with evidence of his innocence.</li>
+                        <li>Attempts to rebut the myths could be easily batted away as a case of no smoke without fire.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 10: Reprimand -->
+            <section>
+                <h1 class="neon-purple">Reprimand (V.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> To scold; find fault with; (n.) a rebuke.</p>
+                    <p><strong>Synonyms:</strong> Reproach; Reproof.</p>
+                    <p><strong>Antonyms:</strong> Pat on the back.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>You’ll get a five thousand pound fine and a severe reprimand for having police lights on your car in the UK.</li>
+                        <li>When I misbehaved in school, my teacher sent me home with a written reprimand for my parents to sign.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 11: Servitude -->
+            <section>
+                <h1 class="neon-green">Servitude (N.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> Slavery, forced labor.</p>
+                    <p><strong>Synonyms:</strong> Bondage, thralldom.</p>
+                    <p><strong>Antonyms:</strong> Liberty.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>My daughter has to work in servitude until she can earn enough money to replace the big-screened television she broke.</li>
+                        <li>In the past, attempts to commit murder were punishable by penal servitude for life.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 12: Slapdash -->
+            <section>
+                <h1 class="neon-blue">Slapdash (Adj.)</h1>
+                <div class="orb" onclick="expandOrb(this)"></div>
+                <div class="hidden">
+                    <p><strong>Definition:</strong> Careless and hasty.</p>
+                    <p><strong>Synonyms:</strong> Cursory, perfunctory, slipshod.</p>
+                    <p><strong>Antonyms:</strong> Painstaking, thorough, in-depth.</p>
+                    <p><strong>Examples:</strong></p>
+                    <ul>
+                        <li>We ran out of time and had to use a slapdash solution that failed to fix the problem.</li>
+                        <li>Her slapdash approach to studying resulted in a poor grade on the exam.</li>
+                    </ul>
+                </div>
+            </section>
+            <!-- Slide 13: Quiz -->
+            <section>
+                <h1 class="neon-purple">Test Your Knowledge: Vocab Quiz in Space!</h1>
+                <div id="quiz">
+                    <!-- Quiz questions will be added here -->
+                </div>
+            </section>
+            <!-- Slide 14: Spy Game -->
+            <section>
+                <h1 class="neon-green">Who is the Spy? – A Galactic Deception Game</h1>
+                <p>One of you is the 'Spy' – you know a secret word from Vocab Unit 5! The rest are 'Innocents' assigned a word. Ask yes/no questions to deduce the word. Vote to eliminate the Spy!</p>
+                <div id="spyBoxes">
+                    <!-- 14 boxes will be generated here -->
+                </div>
+                <button onclick="resetSpyGame()">Reset</button>
+                <div id="timer">Time: 4:00</div>
+                <div id="voting" class="hidden">
+                    <!-- Voting sliders -->
+                </div>
+            </section>
+            <!-- Slide 15: Reveal -->
+            <section>
+                <h1 class="neon-blue">The Spy is Revealed!</h1>
+                <p id="revealText">The Spy was [Player X]! Their secret word was [word]. Innocents win... or do they?</p>
+            </section>
+            <!-- Slide 16: Goodbye -->
+            <section>
+                <h1 class="neon-purple">Goodbye, Space Explorers!</h1>
+                <p>Thanks for joining our English session. May your vocab journey continue among the stars!</p>
+                <p>Session End.</p>
+            </section>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.1/dist/reveal.js"></script>
+    <script>
+        Reveal.initialize({
+            hash: true,
+            transition: 'slide',
+            backgroundTransition: 'zoom'
+        });
+
+        function revealAnswer() {
+            document.getElementById('answer').classList.remove('hidden');
+        }
+
+        function expandOrb(orb) {
+            orb.classList.add('expand');
+            setTimeout(() => {
+                orb.nextElementSibling.classList.remove('hidden');
+            }, 1000);
+        }
+
+        // More JS for quiz and spy game will be added
+    </script>
+</body>
+</html>
